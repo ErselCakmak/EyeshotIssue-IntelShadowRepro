@@ -1,0 +1,8 @@
+.vs/
+artifacts/
+EyeshotIssue/bin/
+EyeshotIssue/obj/
+EyeshotIssue/*.user
+EyeshotIssue/MainWindow.Logic.cs
+EyeshotIssue/ShadowSceneBuilder.cs
+
